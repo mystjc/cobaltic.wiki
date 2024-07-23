@@ -4,7 +4,7 @@ Welcome to the Cobaltic Wiki, a comprehensive guide dedicated to exploring the C
 
 ## Featured Applications and Utilities
 
-Cobaltic has been meticulously designed to enhance the user experience across a wide range of applications and system utilities. See the sidebar to explore a specific feature's galley and manual installation instructions.
+Cobaltic has been meticulously designed to enhance the user experience across a wide range of applications and system utilities. **See the sidebar to explore a specific feature's galley and manual installation instructions.**
 
 <details open>
 <summary>Applications</summary>
