@@ -1,4 +1,4 @@
-# Introduction to Cobaltic: A Blend of Elegance and Warmth
+# Introduction to Cobaltic
 
 Welcome to the Cobaltic Wiki, a comprehensive guide dedicated to exploring the Cobaltic color theme. Inspired by the renowned Nord and Catppuccin color schemes, Cobaltic seeks to harmonize the refined aesthetics and understated beauty of Nord with the inviting warmth and dynamic energy of Catppuccin. This unique fusion results in a color scheme that is not only visually appealing but also highly versatile across various platforms and applications.
 
