@@ -24,6 +24,7 @@ Cobaltic has been meticulously designed to enhance the user experience across a 
     - KColorScheme - System Color Scheme
     - Konsole - Terminal Emulator
     - KSyntaxHighlighting - System Syntax Highlighting
+- Klassy - KDE Window Decoration
 
 </details>
 
