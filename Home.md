@@ -34,5 +34,3 @@ Welcome to the Cobaltic Wiki, a comprehensive guide dedicated to exploring the C
 - **Papirus Dark** - Icon Pack
 
 </details>
-
-Whether you're looking to customize your development environment, enhance your productivity, or simply want to enjoy a beautiful color scheme on your desktop, Cobaltic offers a unique blend of style and functionality that is sure to impress. Dive deeper into the world of Cobaltic and discover how this color theme can transform your digital workspace.
