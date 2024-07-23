@@ -25,6 +25,7 @@ Welcome to the Cobaltic Wiki, a comprehensive guide dedicated to exploring the C
     - KSyntaxHighlighting - System Syntax Highlighting
 - **Klassy** - KDE Window Decoration
 - **MangoHud** - Game Performance Monitor
+- **Starship** - Terminal Prompt Customization
 
 </details>
 
