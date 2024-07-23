@@ -17,6 +17,7 @@ Welcome to the Cobaltic Wiki, a comprehensive guide dedicated to exploring the C
 
 <details open>
 <summary>System & Utilities</summary>
+
 - fastfetch - System Information Tool
 - **KDE** - Desktop Environment
     - KColorScheme - System Color Scheme
