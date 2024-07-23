@@ -5,7 +5,7 @@ Stylistic color scheme for [Joplin](https://joplinapp.org/), originally inspired
 
 ![](https://github.com/mystjc/cobaltic-themes/blob/main/assets/joplin.png)
 
-## Manuel Installation
+## Manual Installation
 
 **Launch Joplin's desktop application:**
 - Navigate to `Tools > Options > Appearance`
