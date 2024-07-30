@@ -6,7 +6,7 @@ Stylistic color scheme for [Fastfetch](https://github.com/fastfetch-cli/fastfetc
 
 ## Quick Access
 
-[Redirect to this theme's files!](https://github.com/mystjc/cobaltic-themes/tree/main/themes/Fastfetch)
+[Redirect to this theme's location!](https://github.com/mystjc/cobaltic-themes/tree/main/themes/Fastfetch)
 
 ## Installation
 
