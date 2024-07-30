@@ -7,7 +7,7 @@ Welcome to the Cobaltic Wiki, a comprehensive guide dedicated to exploring the C
 <details open>
 <summary>Programs</summary>
 
-- **Joplin** - Note-taking App
+- **[Joplin](https://github.com/mystjc/cobaltic-themes/tree/main/config/joplin-desktop)** - Note-taking App
 - **kitty** - Terminal Emulator
 - **Spicetify** - Spotify Customization
 - **Vencord** - Discord Client
