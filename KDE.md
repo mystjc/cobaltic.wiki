@@ -5,10 +5,6 @@ Stylistic color scheme for [KDE](https://kde.org/)
 
 ![](https://github.com/mystjc/cobaltic-themes/blob/main/assets/kde.png)
 
-## Quick Navigation
-
-[Check out this program's theme settings](https://github.com/mystjc/cobaltic-themes/tree/main/.local/share)
-
 ## Additional Installation Steps
 
 **KColorScheme:**
