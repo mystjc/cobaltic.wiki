@@ -17,4 +17,4 @@ Stylistic color scheme for [Joplin](https://joplinapp.org/), originally inspired
 
 ## Quick Access
 
-[Check out this theme!](https://github.com/mystjc/cobaltic-themes/tree/main/themes/Joplin)
+[Redirect to this theme's files!](https://github.com/mystjc/cobaltic-themes/tree/main/themes/Joplin)
