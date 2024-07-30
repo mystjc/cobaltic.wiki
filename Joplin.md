@@ -5,6 +5,10 @@ Stylistic color scheme for [Joplin](https://joplinapp.org/), originally inspired
 
 ![](https://github.com/mystjc/cobaltic-themes/blob/main/assets/joplin.png)
 
+## Quick Navigation
+
+[Check out this program's theme](https://github.com/mystjc/cobaltic-themes/tree/main/themes/Joplin)
+
 ## Installation
 
 **Joplin:**
