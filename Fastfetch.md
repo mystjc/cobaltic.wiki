@@ -1,3 +1,4 @@
+
 ## Theme Preview
 
 Stylistic color scheme for [Fastfetch](https://github.com/fastfetch-cli/fastfetch/)
