@@ -5,8 +5,12 @@ Stylistic color scheme for [Joplin](https://joplinapp.org/), originally inspired
 
 ![](https://github.com/mystjc/cobaltic-themes/blob/main/assets/joplin.png)
 
-## Additional Installation Steps
+## Installation
 
-**Launch Joplin's desktop application:**
-- Navigate to `Tools > Options > Appearance`
+**Joplin:**
+- Navigate to `~/.config/joplin-desktop/`
+    - Move the file, `userchrome.css`, into the directory
+    - Move the file, `userstyle.css`, into the directory
+- Launch Joplin's desktop application
+    - Navigate to `Tools > Options > Appearance`
 	- Make sure that **Joplin is using Aritim Dark** under Theme
