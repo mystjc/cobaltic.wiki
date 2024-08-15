@@ -24,7 +24,6 @@ Welcome to the Cobaltic Wiki, a comprehensive guide dedicated to exploring the C
 - **[KColorScheme](https://github.com/mystjc/cobaltic-themes/wiki/KDE)** - System Color Scheme
 - **[Klassy](https://github.com/mystjc/cobaltic-themes/wiki/KDE)** - KDE Window Decoration
 - **[Konsole](https://github.com/mystjc/cobaltic-themes/wiki/KDE)** - Terminal Emulator
-- **[KSyntaxHighlighting](https://github.com/mystjc/cobaltic-themes/wiki/KDE)** - System Syntax Highlighting
 
 </details>
 
