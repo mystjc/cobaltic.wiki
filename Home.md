@@ -5,7 +5,7 @@ Welcome to the Cobaltic Wiki, a comprehensive guide dedicated to exploring the C
 ## Featured Software
 
 <details open>
-<summary>Applications & Utilities</summary>
+<summary>Software</summary>
 
 - **[Fastfetch](https://github.com/mystjc/cobaltic-themes/wiki/Fastfetch)** - System Information Tool
 - **[Joplin](https://github.com/mystjc/cobaltic-themes/wiki/Joplin)** - Note-taking App
