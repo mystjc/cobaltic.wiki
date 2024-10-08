@@ -7,7 +7,7 @@ Stylistic color scheme for [Rofi](https://github.com/davatorium/rofi/)
 
 ## Quick Access
 
-[Redirect to this theme's location!](https://github.com/mystjc/cobaltic-themes/tree/main/themes/Rofi)
+[Redirect to this theme's location!](https://github.com/mystjc/cobaltic/tree/main/themes/Rofi)
 
 ## Installation
 
