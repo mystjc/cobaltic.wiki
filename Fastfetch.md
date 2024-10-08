@@ -3,7 +3,7 @@
 
 Stylistic color scheme for [Fastfetch](https://github.com/fastfetch-cli/fastfetch/)
 
-![](https://github.com/mystjc/cobaltic-themes/blob/main/assets/fastfetch.png)
+![](https://github.com/mystjc/cobaltic/blob/main/assets/fastfetch.png)
 
 ## Quick Access
 
