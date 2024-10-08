@@ -7,7 +7,7 @@ Stylistic color scheme for [MangoHud](https://github.com/flightlessmango/MangoHu
 
 ## Quick Access
 
-[Redirect to this theme's location!](https://github.com/mystjc/cobaltic-themes/tree/main/themes/MangoHud)
+[Redirect to this theme's location!](https://github.com/mystjc/cobaltic/tree/main/themes/MangoHud)
 
 ## Installation
 
