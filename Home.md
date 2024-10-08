@@ -7,14 +7,18 @@ Welcome to the Cobaltic Wiki, a comprehensive guide dedicated to exploring the C
 <details open>
 <summary>Software</summary>
 
-- **[Fastfetch](https://github.com/mystjc/cobaltic-themes/wiki/Fastfetch)** - System Information Tool
-- **[Joplin](https://github.com/mystjc/cobaltic-themes/wiki/Joplin)** - Note-taking App
-- **[kitty](https://github.com/mystjc/cobaltic-themes/wiki/kitty)** - Terminal Emulator
-- **[MangoHud](https://github.com/mystjc/cobaltic-themes/wiki/MangoHud)** - Game Performance Monitor
-- **[Starship](https://github.com/mystjc/cobaltic-themes/wiki/Starship)** - Terminal Prompt Customization
-- **[Spicetify](https://github.com/mystjc/cobaltic-themes/wiki/Spicetify)** - Spotify Customization
-- **[Vencord](https://github.com/mystjc/cobaltic-themes/wiki/Vencord)** - Discord Client
-- **[WezTerm](https://github.com/mystjc/cobaltic-themes/wiki/WezTerm)** - Terminal Emulator
+- **[Btop++](https://github.com/mystjc/cobaltic/wiki/Btop++)** - System Monitor
+- **[Fastfetch](https://github.com/mystjc/cobaltic/wiki/Fastfetch)** - System Information Tool
+- **[Joplin](https://github.com/mystjc/cobaltic/wiki/Joplin)** - Note-taking App
+- **[Kitty](https://github.com/mystjc/cobaltic/wiki/Kitty)** - Terminal Emulator
+- **[Lazygit](https://github.com/mystjc/cobaltic/wiki/Lazygit)** - Version Control
+- **[MangoHud](https://github.com/mystjc/cobaltic/wiki/MangoHud)** - Game Performance Monitor
+- **[Rofi](https://github.com/mystjc/cobaltic/wiki/Rofi)** - Launcher
+- **[Starship](https://github.com/mystjc/cobaltic/wiki/Starship)** - Terminal Prompt Customization
+- **[Spicetify](https://github.com/mystjc/cobaltic/wiki/Spicetify)** - Spotify Customization
+- **[Vencord](https://github.com/mystjc/cobaltic/wiki/Vencord)** - Discord Client
+- **[WezTerm](https://github.com/mystjc/cobaltic/wiki/WezTerm)** - Terminal Emulator
+- **[Yazi](https://github.com/mystjc/cobaltic/wiki/Yazi)** - File Manager
 
 </details>
 
