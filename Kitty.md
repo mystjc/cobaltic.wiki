@@ -1,13 +1,13 @@
 
 ## Theme Preview
 
-Stylistic color scheme for [kitty](https://sw.kovidgoyal.net/kitty/)
+Stylistic color scheme for [Kitty](https://sw.kovidgoyal.net/kitty/)
 
 ![](https://github.com/mystjc/cobaltic-themes/blob/main/assets/kitty.png)
 
 ## Quick Access
 
-[Redirect to this theme's location!](https://github.com/mystjc/cobaltic-themes/tree/main/themes/kitty)
+[Redirect to this theme's location!](https://github.com/mystjc/cobaltic/tree/main/themes/kitty)
 
 ## Installation
 
