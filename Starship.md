@@ -7,7 +7,7 @@ Stylistic color scheme for [Starship](https://starship.rs/)
 
 ## Quick Access
 
-[Redirect to this theme's location!](https://github.com/mystjc/cobaltic-themes/tree/main/themes/Starship)
+[Redirect to this theme's location!](https://github.com/mystjc/cobaltic/tree/main/themes/Starship)
 
 ## Installation
 
