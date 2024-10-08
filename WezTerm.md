@@ -7,7 +7,7 @@ Stylistic color scheme for [WezTerm](https://wezfurlong.org/wezterm/index.html)
 
 ## Quick Access
 
-[Redirect to this theme's location!](https://github.com/mystjc/cobaltic-themes/tree/main/themes/WezTerm)
+[Redirect to this theme's location!](https://github.com/mystjc/cobaltic/tree/main/themes/WezTerm)
 
 ## Installation
 
