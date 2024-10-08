@@ -7,7 +7,7 @@ Stylistic color scheme for [Joplin](https://joplinapp.org/), originally inspired
 
 ## Quick Access
 
-[Redirect to this theme's location!](https://github.com/mystjc/cobaltic-themes/tree/main/themes/Joplin)
+[Redirect to this theme's location!](https://github.com/mystjc/cobaltic/tree/main/themes/Joplin)
 
 ## Installation
 
